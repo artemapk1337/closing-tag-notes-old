@@ -1,293 +1,408 @@
 <!DOCTYPE html>
-<html lang="ru" data-theme="light">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Закрывающий тег — заметки о вёрстке, доступности и аккуратном коде.">
-  <meta name="theme-color" content="#f2eee2">
-  <title>Закрывающий тег — блог о вёрстке</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <a class="skip-link" href="#posts">К заметкам</a>
-  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progress-bar"></span></div>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закрывающий тег</title>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+  </head>
+  <body class="page">
+    <header class="header block">
+      <h1 class="header__logo">&lt;/&gt;</h1>
+      <p class="header__subtitle">Закрывающий тег</p>
+    </header>
 
-  <header class="masthead">
-    <div class="shell masthead__inner">
-      <a class="brand" href="#top">
-        <span class="brand__code" aria-hidden="true">&lt;/&gt;</span>
-        <span class="brand__text">Закрывающий<br>тег</span>
-      </a>
+    <main class="content block">
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_sepia"
+            src="https://picsum.photos/seed/closing-tag-1/700/700"
+            alt="Абстрактная фотография: первый шаг"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Начало</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Первый шаг</h2>
+          <div class="card__text">
+            <p>
+              Когда я только открыл курс, HTML и CSS казались наборами странных
+              слов. Но первый сверстанный блок сработал, и страх отступил.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
 
-      <nav class="masthead__nav" aria-label="Разделы блога">
-        <a class="masthead__link" href="#posts">Заметки</a>
-        <a class="masthead__link" href="#about">О блоге</a>
-      </nav>
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_cool"
+            src="https://picsum.photos/seed/closing-tag-2/700/700"
+            alt="Абстрактная фотография: первые стили"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Удивление</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Магия CSS</h2>
+          <div class="card__text">
+            <p>
+              Flexbox и Grid открыли глаза на то, как можно управлять страницей.
+              Вместо десятков хаков — пара строк, и всё стоит на месте.
+            </p>
+            <p>
+              Самым полезным оказалось не заучивание свойств, а умение смотреть
+              в инструменты разработчика и спрашивать «почему».
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
 
-      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" aria-label="Переключить тему">
-        <span class="theme-toggle__icon" aria-hidden="true">☀</span>
-        <span class="theme-toggle__text">светлая</span>
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_bright"
+            src="https://picsum.photos/seed/closing-tag-3/700/700"
+            alt="Абстрактная фотография: адаптивность"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Адаптив</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Работа на любом экране</h2>
+          <div class="card__text">
+            <p>
+              Адаптивная вёрстка — это уважение к человеку по ту сторону
+              экрана. Сначала руками, потом медиазапросами, потом снова руками.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_noir"
+            src="https://picsum.photos/seed/closing-tag-4/700/700"
+            alt="Абстрактная фотография: анимации"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Движение</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Оживил страницу</h2>
+          <div class="card__text">
+            <p>
+              Переходы и keyframes сначала пугали. Потом я понял: анимация —
+              это просто время, функция и повторение.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_warm"
+            src="https://picsum.photos/seed/closing-tag-5/700/700"
+            alt="Абстрактная фотография: JavaScript"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Код</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">JavaScript</h2>
+          <div class="card__text">
+            <p>
+              Первые функции, события и DOM-запросы. Я начал понимать, что
+              страница — это дерево, с которым можно разговаривать.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_faded"
+            src="https://picsum.photos/seed/closing-tag-6/700/700"
+            alt="Абстрактная фотография: проекты"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Проекты</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">От идеи до сдачи</h2>
+          <div class="card__text">
+            <p>
+              Сначала казалось, что проекты не по силам. Но один шаг за другим
+              — и вот уже готовый сайт, который открывается в браузере.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer block">
+      <p class="footer__text">
+        Курс вёрстки — это путь от первого тега до закрывающего.
+      </p>
+      <button class="command-button" type="button" id="save-button">
+        <span class="button__text">Сохранить на память</span>
       </button>
-    </div>
-  </header>
+    </footer>
 
-  <main id="top">
-    <section class="intro">
-      <div class="shell intro__grid">
-        <div>
-          <p class="kicker">заметки студенческой редакции</p>
-          <h1 class="intro__title">Закрывающий<br>тег</h1>
-        </div>
-        <p class="intro__lead">
-          Короткие заметки о том, как верстать так, чтобы страница работала
-          и без мыши, и без зрения, и на телефоне. Без воды и заклинаний.
-        </p>
-      </div>
-    </section>
-
-    <section class="posts shell" id="posts" aria-labelledby="posts-title">
-      <div class="posts__head">
-        <h2 class="visually-hidden" id="posts-title">Список заметок</h2>
-        <p class="posts__count" id="posts-count">4 заметки</p>
-        <div class="posts__filters" role="group" aria-label="Фильтр по тегам">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">Все</button>
-          <button class="filter" type="button" data-filter="разметка" aria-pressed="false">Разметка</button>
-          <button class="filter" type="button" data-filter="доступность" aria-pressed="false">Доступность</button>
-          <button class="filter" type="button" data-filter="css" aria-pressed="false">CSS</button>
-        </div>
-      </div>
-
-      <article class="post" data-tags="разметка доступность">
-        <header class="post__head">
-          <p class="post__meta">
-            <time datetime="2026-11-28">28 ноября 2026</time>
-            <span aria-hidden="true">·</span>
-            <span>4 мин</span>
-          </p>
-          <h2 class="post__title">Зачем нужен закрывающий тег</h2>
-          <p class="post__lead">
-            Пара «открывающий — закрывающий» задаёт границы элемента.
-            Без второй половины браузер угадывает, и угадывает не всегда верно.
-          </p>
-        </header>
-
-        <details class="post__details">
-          <summary class="post__summary">
-            <span>Читать полностью</span>
-            <span class="post__arrow" aria-hidden="true">↓</span>
-          </summary>
-          <div class="post__body">
-            <p>
-              Вложенность — основа разметки. Элемент внутри другого элемента
-              называется дочерним, и браузер строит из этого дерево документа.
-              Если закрыть тег не там, дерево ломается: часть содержимого
-              уезжает в чужой контейнер.
-            </p>
-            <p>
-              Проверка простая: откройте страницу и пройдите по ней клавишей
-              <kbd>Tab</kbd>. Если порядок фокуса скачет по экрану, скорее всего
-              нарушена вложенность или порядок элементов в разметке.
-            </p>
-            <pre><code>&lt;ul&gt;
-  &lt;li&gt;первый&lt;/li&gt;
-  &lt;li&gt;второй&lt;/li&gt;
-&lt;/ul&gt;</code></pre>
-            <p>
-              Валидатор разметки не заменяет голову, но ловит забытые
-              закрывающие теги быстрее, чем глаз.
-            </p>
-          </div>
-        </details>
-
-        <footer class="post__footer">
-          <ul class="post__tags">
-            <li class="post__tag">разметка</li>
-            <li class="post__tag">основы</li>
-          </ul>
-          <button class="like" type="button" data-id="post-1" data-likes="14" aria-pressed="false">
-            <span class="like__icon" aria-hidden="true">♥</span>
-            <span class="like__count">14</span>
-            <span class="visually-hidden">Поставить отметку «нравится»</span>
-          </button>
-        </footer>
-      </article>
-
-      <article class="post" data-tags="разметка доступность">
-        <header class="post__head">
-          <p class="post__meta">
-            <time datetime="2026-11-19">19 ноября 2026</time>
-            <span aria-hidden="true">·</span>
-            <span>3 мин</span>
-          </p>
-          <h2 class="post__title">Ссылка должна быть ссылкой</h2>
-          <p class="post__lead">
-            Кнопка выполняет действие, ссылка ведёт на адрес. Подмена одного
-            другим ломает привычки: средняя кнопка мыши и Ctrl+клик перестают работать.
-          </p>
-        </header>
-
-        <details class="post__details">
-          <summary class="post__summary">
-            <span>Читать полностью</span>
-            <span class="post__arrow" aria-hidden="true">↓</span>
-          </summary>
-          <div class="post__body">
-            <p>
-              Ссылка (<code>a</code> с атрибутом <code>href</code>) открывается
-              в новой вкладке, копируется в буфер и попадает в закладки. Кнопка
-              (<code>button</code>) ничего этого не умеет, зато умеет отправлять
-              форму и менять состояние страницы.
-            </p>
-            <p>
-              Если элемент ведёт на другой адрес — это ссылка. Если запускает
-              скрипт на месте — кнопка. Оформление бывает любым, семантика — нет.
-            </p>
-            <aside class="note">
-              <p><strong>Правило джуна:</strong> сначала спросите «куда это ведёт», потом «как это выглядит».</p>
-            </aside>
-          </div>
-        </details>
-
-        <footer class="post__footer">
-          <ul class="post__tags">
-            <li class="post__tag">семантика</li>
-            <li class="post__tag">доступность</li>
-          </ul>
-          <button class="like" type="button" data-id="post-2" data-likes="31" aria-pressed="false">
-            <span class="like__icon" aria-hidden="true">♥</span>
-            <span class="like__count">31</span>
-            <span class="visually-hidden">Поставить отметку «нравится»</span>
-          </button>
-        </footer>
-      </article>
-
-      <article class="post" data-tags="доступность css">
-        <header class="post__head">
-          <p class="post__meta">
-            <time datetime="2026-11-07">7 ноября 2026</time>
-            <span aria-hidden="true">·</span>
-            <span>5 мин</span>
-          </p>
-          <h2 class="post__title">Фокус, который видно</h2>
-          <p class="post__lead">
-            Убрать обводку у кнопки легко. Сложнее не потерять того, кто ходит
-            по странице с клавиатуры.
-          </p>
-        </header>
-
-        <details class="post__details">
-          <summary class="post__summary">
-            <span>Читать полностью</span>
-            <span class="post__arrow" aria-hidden="true">↓</span>
-          </summary>
-          <div class="post__body">
-            <p>
-              Браузер рисует обводку фокуса сам — это встроенная подсказка
-              «вы здесь». Если снять её через <code>outline: none</code>, нужно
-              вернуть видимый стиль на <code>:focus-visible</code>.
-            </p>
-            <pre><code>button:focus-visible {
-  outline: 3px solid #1f6f62;
-  outline-offset: 3px;
-}</code></pre>
-            <p>
-              <code>:focus-visible</code> срабатывает при навигации с клавиатуры
-              и не мешает мыши. Так обводка остаётся у тех, кому она нужна.
-            </p>
-          </div>
-        </details>
-
-        <footer class="post__footer">
-          <ul class="post__tags">
-            <li class="post__tag">доступность</li>
-            <li class="post__tag">css</li>
-          </ul>
-          <button class="like" type="button" data-id="post-3" data-likes="22" aria-pressed="false">
-            <span class="like__icon" aria-hidden="true">♥</span>
-            <span class="like__count">22</span>
-            <span class="visually-hidden">Поставить отметку «нравится»</span>
-          </button>
-        </footer>
-      </article>
-
-      <article class="post" data-tags="css разметка">
-        <header class="post__head">
-          <p class="post__meta">
-            <time datetime="2026-10-26">26 октября 2026</time>
-            <span aria-hidden="true">·</span>
-            <span>6 мин</span>
-          </p>
-          <h2 class="post__title">Сетка, которая не спорит</h2>
-          <p class="post__lead">
-            Grid не требует магических отступов. Ему достаточно сказать,
-            сколько колонок и что делать, когда места мало.
-          </p>
-        </header>
-
-        <details class="post__details">
-          <summary class="post__summary">
-            <span>Читать полностью</span>
-            <span class="post__arrow" aria-hidden="true">↓</span>
-          </summary>
-          <div class="post__body">
-            <p>
-              Начните с <code>repeat(auto-fit, minmax(240px, 1fr))</code>:
-              колонки сами перестроятся под ширину контейнера. Не нужно
-              вручную считать проценты и подгонять медиазапросы.
-            </p>
-            <pre><code>.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1rem;
-}</code></pre>
-            <p>
-              Если карточек мало, они растянутся на всю ширину. Если много —
-              перенесутся на следующую строку. Красиво и без брейкпоинтов.
-            </p>
-          </div>
-        </details>
-
-        <footer class="post__footer">
-          <ul class="post__tags">
-            <li class="post__tag">css</li>
-            <li class="post__tag">разметка</li>
-          </ul>
-          <button class="like" type="button" data-id="post-4" data-likes="18" aria-pressed="false">
-            <span class="like__icon" aria-hidden="true">♥</span>
-            <span class="like__count">18</span>
-            <span class="visually-hidden">Поставить отметку «нравится»</span>
-          </button>
-        </footer>
-      </article>
-    </section>
-
-    <section class="about shell" id="about" aria-labelledby="about-title">
-      <div class="about__grid">
-        <div>
-          <p class="kicker">о редакции</p>
-          <h2 class="about__title" id="about-title">О блоге</h2>
-        </div>
-        <div class="about__text">
-          <p>
-            Блог ведёт студенческая редакция. Мы пишем о том, что проверяем
-            на своих же проектах: разметке, стилях, клавиатуре и телефонах.
-          </p>
-          <p>
-            Если заметка помогла — поставьте сердечко. Это единственная метрика,
-            которую мы собираем.
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="shell site-footer__inner">
-      <p>© 2026 «Закрывающий тег»</p>
-      <a href="#top">Наверх ↑</a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="./scripts/like.js"></script>
+  </body>
 </html>

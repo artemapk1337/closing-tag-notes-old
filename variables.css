@@ -1,0 +1,26 @@
+/* CSS-переменные проекта */
+
+:root {
+  --font-main: "Inter-Variable", Arial, sans-serif;
+  --font-accent: "PressStart2P", "Courier New", monospace;
+
+  --font-weight-regular: 400;
+  --font-weight-bold: 600;
+
+  --accent-color: #000000;
+  --text-color: #000000;
+  --bg-color: #ffffff;
+  --like-border-color: #000000;
+
+  --bg-image: repeating-linear-gradient(
+      90deg,
+      #d3d3d3 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(180deg, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
+
+  --page-width: clamp(375px, 100vw - 2 * clamp(16px, 4vw, 28px), 700px);
+  --header-height: clamp(340px, 30vw, 360px);
+  --heart-size: clamp(36px, 5vw, 42px);
+}
